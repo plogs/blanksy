@@ -27,3 +27,7 @@ Leave mine alone.
 Thanks,
 
 admin@blanksy.org
+
+<figure class="about-art">
+<img src="/images/no-graffiti-badge-on-a-portrait-poster.jpg" width="800" height="1131" loading="lazy" alt="Oh my God, that's so cute... The way you draw on other people's stuff and impose your ideas. (With a no-graffiti sign.)">
+</figure>

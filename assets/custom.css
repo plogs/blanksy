@@ -96,3 +96,17 @@ body {
   margin: 0;
   border-radius: 4px;
 }
+
+/* Small picture at the end of the About page. Kept well under the size of
+   the wall photo above it, which stays the main image. */
+.about-art {
+  margin: 3rem auto 0;
+  width: min(160px, 40%);
+}
+.about-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border-radius: 4px;
+}
