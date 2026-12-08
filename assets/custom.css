@@ -33,6 +33,34 @@ body {
   }
 }
 
+/* Narrow phones: make the wordmark, toggle and both nav links fit on one line. */
+@media (max-width: 480px) {
+  body > header > div:first-child > a {
+    font-size: 1.25rem;
+  }
+  .btn-dark {
+    margin-inline-start: 0.5rem;
+  }
+  .nav-wrapper {
+    margin-inline-start: 1rem;
+  }
+  .nav-wrapper nav {
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 359px) {
+  body > header > div:first-child > a {
+    font-size: 1.125rem;
+  }
+  .nav-wrapper {
+    margin-inline-start: 0.5rem;
+  }
+  .nav-wrapper nav {
+    gap: 0.75rem;
+  }
+}
+
 /* Footer (layouts/partials/footer.html): wrap instead of squeezing on phones. */
 .site-footer {
   flex-wrap: wrap;
