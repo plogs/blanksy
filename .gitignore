@@ -1,4 +1,6 @@
 .stevei
 .hugo_build.lock
 server
-public/
+/public/
+/resources/_gen/
+/dist/

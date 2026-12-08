@@ -4,6 +4,12 @@ title = 'blanksy .org'
 
 theme = "paper"
 
+# No tag/category pages; the site doesn't use them.
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  color = "light" # hugo-paper background: plain white
+
 [[menu.main]]
     name = "About"
     url = "/about/"

@@ -1,26 +1,19 @@
 {{ define "main" }}
 
-<a href='/about'><img src="/images/oh-my-god-cute.png" alt="That's so cute... the way you draw on other people's stuff and impose your ideas." style="float: right; margin-top: -2em;"></a>
+<a href="/about/"><img src="/images/oh-my-god-cute.png" width="354" height="502" alt="That's so cute... the way you draw on other people's stuff and impose your ideas." style="float: right; margin-top: -2em;"></a>
 
 <div class="custom-home">
 <p>Leave no trace.</p>
 </div>
 
-
-{{/* <h2>Recent Posts</h2> */}}
-
-{{ range where .Pages "Title" "ne" "About" }}
-
-    <article>
-        <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-        <p>{{ .Summary }}</p>
-    </article>
-
+{{/* Posts in content/posts/, ordered by front-matter weight, then date. */}}
+<div class="post-list">
+{{ range where site.RegularPages "Section" "posts" }}
+  <article>
+    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    <p>{{ .Summary | plainify | htmlUnescape | truncate 220 }}</p>
+  </article>
 {{ end }}
-
-
-
-
-
+</div>
 
 {{ end }}
