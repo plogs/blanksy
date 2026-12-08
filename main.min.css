@@ -1488,4 +1488,4 @@
 }@property --tw-ring-offset-shadow{syntax: "*";
   inherits: false;
   initial-value: 0 0 #0000;
-}@keyframes spin{to{transform:rotate(360deg)}}@reference './app.css'
+}@keyframes spin{to{transform:rotate(360deg)}}body{font-family:libre baskerville,serif}@media(max-width:63.99rem){.btn-menu{display:none}.nav-wrapper{position:static;height:auto;flex-direction:row;align-items:center;padding-bottom:0;background:0 0!important}.nav-wrapper::before{display:none}.nav-wrapper nav{display:flex;gap:1.5rem}.nav-wrapper nav a{font-size:1rem;line-height:4.5rem}}.site-footer{flex-wrap:wrap;gap:.25rem 1.5rem;min-height:4.5rem;padding-block:1rem}.site-footer .footer-links{display:flex;gap:1.5rem}.post-list article{margin-block:2rem}.post-list h3{margin-bottom:.25rem}.post-list p{margin-top:0}
