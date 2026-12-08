@@ -79,7 +79,9 @@
   <link
     rel="icon"
     href="{{- site.Params.favicon | default `favicon.ico` | absURL -}}"
+    sizes="any"
   />
+  <link rel="icon" href="{{- `favicon.svg` | absURL -}}" type="image/svg+xml" />
   <link
     rel="apple-touch-icon"
     href="{{- site.Params.appleTouchIcon | default `apple-touch-icon.png` | absURL -}}"
