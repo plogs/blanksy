@@ -15,3 +15,4 @@ the experience of the next person who comes along.
 Better still -- if someone else leaves their crap behind, pack that
 out too, if you can.
 
+{{< post-art "contoured-woman-with-playful-caption-2.jpg" >}}

@@ -10,4 +10,4 @@ To cause (someone) to do something by means of force or coercion.
 In the case of graffiti, one forces others to,
 "Look at me! Look at me!"
 
-
+{{< post-art "thoughtful-woman-in-graphite-bold-caption-4.jpg" >}}

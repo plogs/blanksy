@@ -1,0 +1,11 @@
+{{- /*
+  Small centered illustration, e.g. at the end of a post:
+    {{< post-art "watercolor-portrait-with-a-witty-caption-1.jpg" >}}
+  Optional second argument: alt text (defaults to the caption in the images).
+  Files live in static/images/.
+*/ -}}
+{{- $src := print "/images/" (.Get 0) -}}
+{{- $alt := .Get 1 | default "Oh my God, that's so cute... The way you draw on other people's stuff and impose your ideas." -}}
+<figure class="post-art">
+  <img src="{{ $src }}" alt="{{ $alt }}" width="800" height="1134" loading="lazy">
+</figure>

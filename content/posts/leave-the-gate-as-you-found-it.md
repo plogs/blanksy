@@ -12,3 +12,5 @@ gate is found open, it should be left open, and if it is closed, it
 should be left closed. If a closed gate absolutely must be traversed,
 it should be closed again afterwards. It applies to visitors
 travelling onto or across farms, ranches, and stations.
+
+{{< post-art "colorful-pop-art-portrait-and-caption-3.jpg" >}}

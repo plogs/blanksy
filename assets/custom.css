@@ -83,3 +83,16 @@ body {
 .post-list p {
   margin-top: 0;
 }
+
+/* Small illustration at the end of a post (layouts/shortcodes/post-art.html) */
+.post-art {
+  margin: 3rem auto 0;
+  max-width: 240px;
+}
+.post-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border-radius: 4px;
+}

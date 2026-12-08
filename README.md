@@ -22,6 +22,10 @@ Two folders, one GitHub repo:
 Edit the file, set `draft: false`, and set `weight:` (lower numbers are listed
 first on the homepage). The homepage summary is the first ~220 characters of the post.
 
+To end a post with a small picture, put the image in `static/images/` and add:
+
+    {{< post-art "my-picture.jpg" >}}
+
 ## Publish
 
     git add -A && git commit -m "New post"

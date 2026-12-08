@@ -11,5 +11,6 @@ draft: false
 graffiti archeology) is writing or drawings made on a wall or other
 surface, usually without permission [see bullying] and within public view.
 
-Modern graffiti is a controversial subject. 
+Modern graffiti is a controversial subject.
 
+{{< post-art "watercolor-portrait-with-a-witty-caption-1.jpg" >}}
